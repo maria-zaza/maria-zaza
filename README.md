@@ -26,8 +26,8 @@ to problem-solving.
 
 | Project | Description | Technologies |
 |---|---|---|
-| [Computational Geometry](https://github.com/maria-zaza/computational-geometry) | Geometric algorithms, numerical robustness and experimental performance analysis | C++, CGAL |
 | [Blockchain Foundations](https://github.com/maria-zaza/blockchain-foundations) | Peer-to-peer blockchain node, transaction validation and multithreaded mining | TypeScript, C++20 |
+| [Computational Geometry](https://github.com/maria-zaza/computational-geometry) | Geometric algorithms, numerical robustness and experimental performance analysis | C++, CGAL |
 | [Algorithms and Complexity](https://github.com/maria-zaza/algorithms-and-complexity) | Algorithm design, correctness proofs, complexity analysis and implementations | C++, LaTeX |
 
 ## Academic Coursework
